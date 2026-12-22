@@ -37,7 +37,7 @@ Senior capstone for Fellows Consulting Group, built by a team of six. The app tu
 
 `FastAPI` `MySQL` `Next.js` `UML`
 
-### Jungle Library
+### [Jungle Library](https://github.com/ethanurh/jungle-library)
 
 A 17-table Oracle database for a library, normalized to 3NF, with integrity constraints, 5 views, 3 triggers and 10 analytical queries.
 
